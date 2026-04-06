@@ -1,0 +1,204 @@
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+.page-content { flex: 1; max-width: 1100px; margin: 0 auto; width: 100%; padding: 40px 24px; }
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 36px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 800;
+  background: var(--grad1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 4px;
+}
+
+.page-subtitle { color: var(--text2); font-size: 15px; }
+
+.exam-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.exam-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.exam-card:hover {
+  border-color: var(--accent1);
+  transform: translateY(-2px);
+}
+
+.exam-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.exam-timer-badge {
+  font-size: 13px;
+  color: var(--text2);
+  background: var(--surface2);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.exam-card-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.exam-card-meta {
+  color: var(--text2);
+  font-size: 14px;
+  display: flex;
+  gap: 16px;
+}
+
+.exam-start-btn { width: 100%; margin-top: auto; }
+
+.loading-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.skeleton {
+  animation: pulse 1.5s ease infinite;
+  background: var(--surface) !important;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px 24px;
+  color: var(--text2);
+}
+
+.empty-icon { font-size: 48px; display: block; margin-bottom: 16px; }
+.empty-state h3 { font-size: 20px; color: var(--text); margin-bottom: 8px; }
+.empty-state p { font-size: 14px; }
+
+/* Admin dashboard extras */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-value { font-size: 32px; font-weight: 800; font-family: 'Syne', sans-serif; }
+.stat-label { color: var(--text2); font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+.admin-exam-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: border-color 0.2s;
+}
+
+.admin-exam-card:hover { border-color: var(--accent1); }
+
+.admin-exam-info { flex: 1; }
+.admin-exam-title { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.admin-exam-meta { color: var(--text2); font-size: 13px; display: flex; gap: 16px; flex-wrap: wrap; }
+
+.admin-exam-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.exams-list { display: flex; flex-direction: column; gap: 12px; }
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.section-title { font-size: 20px; font-weight: 700; }
+
+/* ── Search bar ── */
+.search-bar-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  max-width: 420px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 13px;
+  font-size: 15px;
+  pointer-events: none;
+  line-height: 1;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 38px 10px 38px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-input:focus {
+  border-color: var(--accent1);
+  box-shadow: 0 0 0 3px rgba(109,40,217,0.1);
+}
+
+.search-input::placeholder { color: var(--text3); }
+
+.search-clear {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: var(--text3);
+  line-height: 1;
+  padding: 2px 4px;
+  transition: color 0.15s;
+}
+.search-clear:hover { color: var(--text); }
+
+/* no-results message */
+.search-no-results {
+  text-align: center;
+  padding: 40px 24px;
+  color: var(--text2);
+  font-size: 14px;
+}

@@ -1,0 +1,90 @@
+.code-entry-card {
+  max-width: 540px;
+  margin: 0 auto 40px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 48px 40px;
+  text-align: center;
+}
+
+.code-entry-icon { font-size: 48px; margin-bottom: 16px; }
+.code-entry-title { font-size: 26px; font-weight: 800; margin-bottom: 8px; }
+.code-entry-sub { color: var(--text2); font-size: 14px; margin-bottom: 28px; }
+
+.code-form {
+  display: flex;
+  gap: 10px;
+}
+
+.code-input {
+  flex: 1;
+  font-size: 22px;
+  font-weight: 800;
+  font-family: 'Syne', sans-serif;
+  letter-spacing: 4px;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 16px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface2);
+  color: var(--text);
+  transition: border-color 0.2s;
+}
+
+.code-input:focus { border-color: var(--accent1); outline: none; }
+.code-input::placeholder { letter-spacing: 2px; font-size: 16px; font-weight: 400; color: var(--text3); }
+
+.code-submit { padding: 16px 24px; font-size: 15px; white-space: nowrap; }
+
+.exam-preview { max-width: 540px; margin: 0 auto; }
+
+.ep-found {
+  text-align: center;
+  color: #6ee7b7;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.ep-card {
+  background: var(--surface);
+  border: 2px solid #10b981;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ep-top { display: flex; align-items: center; justify-content: space-between; }
+.ep-title { font-size: 24px; font-weight: 800; }
+
+.ep-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text2);
+  font-size: 14px;
+  background: var(--surface2);
+  padding: 16px;
+  border-radius: var(--radius-sm);
+}
+
+.ep-meta strong { color: var(--text); }
+
+.ep-rules {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text2);
+}
+
+.ep-start { width: 100%; padding: 16px; font-size: 16px; }
+
+@media (max-width: 540px) {
+  .code-form { flex-direction: column; }
+  .code-entry-card { padding: 32px 20px; }
+}
